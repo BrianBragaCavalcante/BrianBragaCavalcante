@@ -2,12 +2,6 @@
   
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=Hello,+My+name+is+Brian;I'm+18+years+old;I+am+from+Brasil,+SP;Visit+my+portfolio+by+clicking+here;Be+Welcome!+:%29)](https://brianbragacavalcante.github.io/)
 
-
-<div>
-<img height=185px src="https://github-readme-stats.vercel.app/api?username=BrianBragaCavalcante&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117"> 
-<img height=185px src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrianBragaCavalcante&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117">
-</div>
-
 ### Languages
 
 ![My Languages](https://skillicons.dev/icons?i=py,js,html,css)
