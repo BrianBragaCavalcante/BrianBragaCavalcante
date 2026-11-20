@@ -10,7 +10,7 @@
 ![My Clouds](https://skillicons.dev/icons?i=azure,aws,gcp)
 
 ### Databases
-![My Databases](https://skillicons.dev/icons?i=mysql,sqlite)
+![My Databases](https://skillicons.dev/icons?i=mysql,sqlite,mongodb)
 
 ### Technologies
 ![My Skills](https://skillicons.dev/icons?i=flask,sklearn,nodejs,git,github,raspberrypi,postman,replit)
