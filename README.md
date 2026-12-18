@@ -4,7 +4,7 @@
 
 ### Languages
 
-![My Languages](https://skillicons.dev/icons?i=py,js,html,css)
+![My Languages](https://skillicons.dev/icons?i=py,js,html,css,c)
 
 ### Clouds
 ![My Clouds](https://skillicons.dev/icons?i=azure,aws,gcp)
